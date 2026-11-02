@@ -37,6 +37,7 @@ let
     "stats"
     "todo"
     "up"
+    "vault"
   ];
 in
 {
